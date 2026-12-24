@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**fudhailafwan-mz/fudhailafwan-mz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, saya Fudhail Afwan 👋
+Pelajar [course] di [universiti], sedang mencari internship dalam bidang [bidang].
 
-Here are some ideas to get you started:
+## Skills
+[bahasa programming, database, tools]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+### Clinic Management System
+[1-2 ayat: fungsi sistem dan tools yang digunakan]
+
+### Ransomware Detection
+[1-2 ayat: kaedah detection dan tools yang digunakan]
+
+## Contact
+Email: [email awak]
