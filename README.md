@@ -5,7 +5,7 @@ Welcome to my portfolio! Here is a summary of my projects.
 ## 📚 Table of Contents
 
 - [MyWoundTrack: Wound Management System](#MyWoundTrack-clinic-management-system)
-- [Ransomware Detection](#ransomware-detection)
+- [XplainRansom: Ransomware Detection Based On Behavioral Analysis](#ransomware-detection)
 
 ---
 
@@ -19,4 +19,4 @@ Welcome to my portfolio! Here is a summary of my projects.
 
 | Project Link | Completion Date | Tools | Project Description |
 |:---:|:---:|:---:|---|
-| 🛡️ [Ransomware Detection](https://github.com/fudhailafwan-mz/ransomware-detection-with-machinelearning) | [Month Year] | [Tools] | Developed a system that detects ransomware using [method]. My role was [what you did]. |
+| 🛡️ [XplainRansom: Ransomware Detection Based On Behavioral Analysis](https://github.com/fudhailafwan-mz/ransomware-detection-with-machinelearning) | [Month Year] | [Tools] | Developed a system that detects ransomware using [method]. My role was [what you did]. |
