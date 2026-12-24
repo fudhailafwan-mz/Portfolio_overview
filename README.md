@@ -4,7 +4,7 @@ Welcome to my portfolio! Here is a summary of my projects.
 
 ## 📚 Table of Contents
 
-- [MyWoundTrack: Clinic Management System](#MyWoundTrack-clinic-management-system)
+- [MyWoundTrack: Wound Management System](#MyWoundTrack-clinic-management-system)
 - [Ransomware Detection](#ransomware-detection)
 
 ---
@@ -13,7 +13,7 @@ Welcome to my portfolio! Here is a summary of my projects.
 
 | Project Link | Completion Date | Tools | Project Description |
 |:---:|:---:|:---:|---|
-| 🏥 [Clinic System](PASTE-REPO-LINK) | [Month Year] | [Tools] | Developed a system to manage [patient records, appointments, etc.]. My role was [what you did]. |
+| 🏥 [MyWoundTrack: Wound Management System](PASTE-REPO-LINK) | [Month Year] | [Tools] | Developed a system to manage [patient records, appointments, etc.]. My role was [what you did]. |
 
 ## Ransomware Detection
 
