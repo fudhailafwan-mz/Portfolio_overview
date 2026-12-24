@@ -1,7 +1,22 @@
-# Portfolio
-Welcome to my data portfolio! Here, I document a summary of my projects in the data field.
+# 🗺️ Portfolio
 
+Welcome to my portfolio! Here is a summary of my projects.
 
-# Table of Contents
-- Projects
+## 📚 Table of Contents
 
+- [Clinic Management System](#clinic-management-system)
+- [Ransomware Detection](#ransomware-detection)
+
+---
+
+## Clinic Management System
+
+| Project Link | Completion Date | Tools | Project Description |
+|:---:|:---:|:---:|---|
+| 🏥 [Clinic System](PASTE-REPO-LINK) | [Month Year] | [Tools] | Developed a system to manage [patient records, appointments, etc.]. My role was [what you did]. |
+
+## Ransomware Detection
+
+| Project Link | Completion Date | Tools | Project Description |
+|:---:|:---:|:---:|---|
+| 🛡️ [Ransomware Detection](PASTE-REPO-LINK) | [Month Year] | [Tools] | Developed a system that detects ransomware using [method]. My role was [what you did]. |
