@@ -9,13 +9,13 @@ Hi, my name is Muhammad Fudhail Afwan and welcome to my portfolio! Here is a sum
 
 ---
 
-## Clinic Management System
+## Wound Care Management System
 
 | Project Link | Completion Date | Tools | Project Description |
 |:---:|:---:|:---:|---|
 | 🏥 [MyWoundTrack: Wound Management System](PASTE-REPO-LINK) | [08 / 2025] | [Tools] | Developed a system to manage [patient records, appointments, etc.]. My role was [what you did]. |
 
-## Ransomware Detection
+## HxAI Ransomware Detection
 
 | Project Link | Completion Date | Tools | Project Description |
 |:---:|:---:|:---:|---|
