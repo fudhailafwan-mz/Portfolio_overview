@@ -19,4 +19,4 @@ Welcome to my portfolio! Here is a summary of my projects.
 
 | Project Link | Completion Date | Tools | Project Description |
 |:---:|:---:|:---:|---|
-| 🛡️ [Ransomware Detection](PASTE-REPO-LINK) | [Month Year] | [Tools] | Developed a system that detects ransomware using [method]. My role was [what you did]. |
+| 🛡️ [Ransomware Detection](https://github.com/fudhailafwan-mz/ransomware-detection-with-machinelearning) | [Month Year] | [Tools] | Developed a system that detects ransomware using [method]. My role was [what you did]. |
