@@ -13,10 +13,10 @@ Welcome to my portfolio! Here is a summary of my projects.
 
 | Project Link | Completion Date | Tools | Project Description |
 |:---:|:---:|:---:|---|
-| 🏥 [MyWoundTrack: Wound Management System](PASTE-REPO-LINK) | [Month Year] | [Tools] | Developed a system to manage [patient records, appointments, etc.]. My role was [what you did]. |
+| 🏥 [MyWoundTrack: Wound Management System](PASTE-REPO-LINK) | [08 / 2025] | [Tools] | Developed a system to manage [patient records, appointments, etc.]. My role was [what you did]. |
 
 ## Ransomware Detection
 
 | Project Link | Completion Date | Tools | Project Description |
 |:---:|:---:|:---:|---|
-| 🛡️ [XplainRansom: Ransomware Detection Based On Behavioral Analysis](https://github.com/fudhailafwan-mz/ransomware-detection-with-machinelearning) | [Month Year] | [Tools] | Developed a system that detects ransomware using [method]. My role was [what you did]. |
+| 🛡️ [XplainRansom: Ransomware Detection Based On Behavioral Analysis](https://github.com/fudhailafwan-mz/ransomware-detection-with-machinelearning) | [12 / 2027] | [Tools] | Developed a system that detects ransomware using [method]. My role was [what you did]. |
