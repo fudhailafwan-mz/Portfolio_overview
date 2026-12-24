@@ -1,4 +1,4 @@
-# 🗺️ Portfolio
+# 🗺️ My Portfolio
 
 Welcome to my portfolio! Here is a summary of my projects.
 
