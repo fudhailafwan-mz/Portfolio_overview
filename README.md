@@ -1,6 +1,6 @@
 # 🗺️ My Portfolio
 
-Hi, My name is Muhammad Fudhail Afwan and welcome to my portfolio! Here is a summary of my projects.
+Hi, my name is Muhammad Fudhail Afwan and welcome to my portfolio! Here is a summary of my projects.
 
 ## 📚 Table of Contents
 
