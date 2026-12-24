@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Hi, saya Fudhail Afwan 👋
+# Muhammad Fudhail Afwan Bin Mohamad Arif 👋
 Pelajar [course] di [universiti], sedang mencari internship dalam bidang [bidang].
 
 ## Skills
