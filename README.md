@@ -4,7 +4,7 @@ Welcome to my portfolio! Here is a summary of my projects.
 
 ## 📚 Table of Contents
 
-- [Clinic Management System](#clinic-management-system)
+- [MyWoundTrack-Clinic Management System](#clinic-management-system)
 - [Ransomware Detection](#ransomware-detection)
 
 ---
